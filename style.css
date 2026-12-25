@@ -1,0 +1,90 @@
+
+/* Overall webpage */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    margin: 0;
+    padding: 30px;
+}
+
+/* Registration form */
+.container {
+    width: 450px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #172b4d;
+    font-size: 26px;
+}
+
+/* Sub heading */
+h2 {
+    text-align: center;
+    color: #2874a6;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Form labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input fields and dropdowns */
+input, select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 7px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Highlight input when selected */
+input:focus, select:focus {
+    outline: none;
+    border-color: #2874a6;
+}
+
+/* Buttons section */
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Button design */
+button {
+    flex: 1;
+    padding: 12px;
+    background-color: #2874a6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Mouse hover effect */
+button:hover {
+    background-color: #172b4d;
+}
+
+/* Thank you message */
+p {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-top: 20px;
+}
